@@ -26,7 +26,7 @@ export default function Footer() {
 
   return (
     <footer
-      className="h-auto bg-black flex flex-col items-center"
+      className="h-auto  flex flex-col items-center"
       role="contentinfo"
     >
       <div className=" m-1 border border-solid border-red-600 rounded-2xl overflow-hidden min-h-40  md:h-20 md:w-[95%] p-1    lg:w-[80%] flex  flex-row ">
@@ -60,7 +60,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="  w-full  p-2  flex flex-wrap justify-around  ">
+      <div className="  w-full  p-4  flex flex-wrap   ">
         {/* 1. روابط مهمة */}
         <FooterLinks
           title="روابط مهمة"
