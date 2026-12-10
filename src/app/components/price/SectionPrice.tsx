@@ -3,16 +3,16 @@ import Price from './Price'
 
 export default function SectionPrice() {
   return (
-    <section className="flex flex-col mt-20 items-center" aria-labelledby="pricing-title">
+    <section className="  flex flex-col mt-20 items-center " aria-labelledby="pricing-title">
       <div className="w-[90%] text-center mb-10">
         {/* تغيير الحجم إلى 12px لضمان الوصول Accessibility */}
         <span className="text-slate-200 font-bold block mb-2 text-[12px] md:text-sm">
           الخطوة 1 من 3
         </span>
         
-        <h1 id="pricing-title" className="text-3xl md:text-4xl font-black mb-4 tracking-tight">
+        <h2 id="pricing-title" className="text-3xl md:text-4xl font-black mb-4 tracking-tight">
           اختر خطة اشتراك IPTV المناسبة لك
-        </h1>
+        </h2>
         
         <p className="text-[14px] md:text-base text-[#8d8f94] max-w-lg mx-auto leading-relaxed">
           استمتع بأفضل جودة بث بدون تقطيع. 
@@ -23,7 +23,7 @@ export default function SectionPrice() {
       </div>
 
       {/* تحسين الـ Grid لتقليل جهد المتصفح في الحسابات Layout Reflow */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full max-w-6xl px-4">
+      <div className=" pb-5  flex flex-col  items-center  gap-6 w-full max-w-6xl px-4">
         <Price
           month="شهر واحد"
           eur="9"
