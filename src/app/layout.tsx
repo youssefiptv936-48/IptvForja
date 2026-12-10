@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/footer/Footer";
@@ -6,7 +7,7 @@ import { Organization } from "./schemas/organization/Organization";
 import { GoogleAnalytics } from "@next/third-parties/google";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.iptvforja.com"),
+  metadataBase: new URL("https://iptvforja.com"),
 
   title: "أفضل اشتراك IPTV في المغرب 2026 – سيرفرات بدون تقطيع ودعم فني",
 
@@ -76,6 +77,16 @@ export default function RootLayout({
         <Footer />
 
         {gaId && <GoogleAnalytics gaId={gaId} />}
+
+        <Script id="microsoft-clarity" strategy="afterInteractive">
+          {`
+            (function(c,l,a,r,i,t,y){
+                c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+                t=l.createElement(r);t.async=1;t.src="https://clarity.ms"+i;
+                y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+            })(window, document, "clarity", "script", "zqkp1tm7rs");
+          `}
+        </Script>
       </body>
     </html>
   );
