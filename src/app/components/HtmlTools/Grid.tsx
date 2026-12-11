@@ -3,7 +3,6 @@ import Link from "next/link";
 
 import Crown from "../heroicons/Crown";
 import Gift from "../heroicons/Gift";
-import MarqueeChannel from "./MarqueeChannel";
 
 interface MarqueeItem {
   title: string;
@@ -19,19 +18,11 @@ interface Props {
   channelsports: MarqueeItem[];
 }
 
-export default function Grid({
-  src,
-  alt,
-  title,
-  paragraph,
-  titlechannel,
-  channelsports,
-  parachannel,
-}: Props) {
+export default function Grid({ src, alt, title, paragraph }: Props) {
   return (
-    <section className="relative w-full min-h-[80vh] md:h-screen pt-5">
-      <div className="relative h-[50vh] md:min-h-[60vh] flex">
-        <div className="relative h-full w-full md:w-1/2">
+    <section className=" grid md:grid-cols-2 md:gap-1 w-full min-h-[80vh] md:h-[50vh]  pt-5">
+      <div className="relative h-[50vh] md:min-h-[60vh] flex ">
+        <div className="relative h-full w-full ">
           <Image
             src={src}
             alt={alt}
@@ -40,13 +31,12 @@ export default function Grid({
             priority
             quality={75}
             sizes="(max-width: 768px) 100vw, 50vw"
-            placeholder="blur"
             blurDataURL="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg=="
             className="object-contain object-right md:object-cover"
           />
         </div>
 
-        <div className="absolute left-0 w-[60%] text-amber-50 h-full p-3 flex flex-col justify-center items-center sm:w-1/2">
+        <div className="absolute left-0 w-[60%]  text-amber-50 h-full p-3 flex flex-col justify-center items-center sm:w-1/2">
           <h2 className="text-3xl font-bold">
             <span>{title[0]}</span>
             <br />
@@ -77,22 +67,28 @@ export default function Grid({
         </div>
       </div>
 
-      <h2 className="mr-3 pr-2 text-xl font-bold border-r-2 text-slate-200 border-red-600 my-4">
-        {titlechannel}
-      </h2>
+      <div className="bg-zinc-900 border border-zinc-800 p-5 rounded-xl text-white">
+        {/* مربع رمادي مؤقت مكان الصورة */}
+        <div className=" relative w-full h-40 md:h-1/2 bg-zinc-800 rounded-lg mb-4">
+          <Image
+            src="/images/beinsport.jpg"
+            alt="بث مباشر قنوات بي إن سبورت beIN Sports جودة 4K بدون تقطيع"
+            fill
+            sizes="(max-width: 640px) 100vw, 50vw"
+            quality={80}
+            className="object-cover"
+          />
+        </div>
 
-      <MarqueeChannel channels={channelsports} />
+        <h3 className="text-xl font-bold mb-2">قنوات beINSport </h3>
+        <p className="text-sm text-slate-400 mb-4">
+          تابع جميع مباريات دوري أبطال أوروبا، الدوريات الخمس الكبرى، ومباريات
+          المنتخب المغربي بتعليق عربي وجودة 4K بدون تقطيع.
+        </p>
 
-      <p className="text-slate-200 text-center p-2">{parachannel}</p>
-
-      <div className="w-full px-5 h-auto">
-        <Link
-          href="/Test-Iptv"
-          className="py-1.5 w-full mt-1 rounded-md border-2 text-xl text-slate-200 font-bold bg-red-600 border-red-600 flex justify-center gap-2"
-        >
-          <Gift />
-          شاهد مجانا
-        </Link>
+        <button className="w-full py-2 bg-red-600 rounded-lg font-bold">
+          زر تجريبي
+        </button>
       </div>
     </section>
   );

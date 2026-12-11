@@ -15,7 +15,7 @@ export default function Price({ month, link, eur, featured, planId }: PriceProps
   return (
     <article 
       id={planId}
-      className={`relative bg-black  justify-center   w-[80%] p-4 m-1 border-2 border-solid rounded-2xl lg:w-64 
+      className={`relative bg-black  justify-center   w-[80%] md:w-8/12 p-4  border-2 border-solid rounded-2xl lg:w-64 
       ${featured 
         ? 'border-yellow-500 scale-105 z-10 shadow-[0_0_25px_rgba(234,179,8,0.25)]' 
         : 'border-red-600 hover:border-red-500' 

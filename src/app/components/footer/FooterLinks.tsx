@@ -15,7 +15,7 @@ interface Props {
 
 export default function FooterLinks({ title, links }: Props) {
   return (
-    <div className="w-1/2 ">
+    <div className="w-1/2 md:w-50 ">
       <H2>{title}</H2>
        <Border_Row width="w-30" />
       <ul className="mt-3 ">

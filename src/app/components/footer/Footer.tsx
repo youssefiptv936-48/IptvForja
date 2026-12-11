@@ -24,6 +24,17 @@ export default function Footer() {
   // الحصول على السنة الحالية تلقائياً لجعل المحتوى يبدو "محدثاً" دائماً أمام جوجل
   const currentYear = new Date().getFullYear();
 
+  const cards = [
+    {
+      id: 1,
+      image: "/images/card1.jpg",
+      title: "عنوان البطاقة الأولى",
+      desc: "هنا تكتب وصفاً مختصراً وواضحاً يوضح تفاصيل الباقة أو الخدمة.",
+      href: "/abonnement-iptv",
+    },
+  
+  ];
+
   return (
     <footer
       className="h-auto  flex flex-col items-center"
@@ -60,7 +71,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="  w-full  p-4  flex flex-wrap   ">
+      <div className="  w-full  p-4  flex flex-wrap md:flex-row   ">
         {/* 1. روابط مهمة */}
         <FooterLinks
           title="روابط مهمة"

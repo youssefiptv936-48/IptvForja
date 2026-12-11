@@ -1,29 +1,29 @@
 import React from 'react'
 import Price from './Price'
+import H1 from '../HtmlTools/H1'
 
 export default function SectionPrice() {
   return (
-    <section className="  flex flex-col mt-20 items-center " aria-labelledby="pricing-title">
-      <div className="w-[90%] text-center mb-10">
-        {/* تغيير الحجم إلى 12px لضمان الوصول Accessibility */}
-        <span className="text-slate-200 font-bold block mb-2 text-[12px] md:text-sm">
-          الخطوة 1 من 3
-        </span>
+    <section className="  flex flex-col mt-20 items-center  " aria-labelledby="pricing-title">
+      <div className="w-[90%]  ">
+        <H1>
+          افضل اشتراك iptv 
+        </H1>
         
-        <h2 id="pricing-title" className="text-3xl md:text-4xl font-black mb-4 tracking-tight">
+        <h2 id="pricing-title" className="text-3xl md:text-4xl font-black text-center tracking-tight">
           اختر خطة اشتراك IPTV المناسبة لك
         </h2>
         
         <p className="text-[14px] md:text-base text-[#8d8f94] max-w-lg mx-auto leading-relaxed">
-          استمتع بأفضل جودة بث بدون تقطيع. 
+          استمتع بأفضل  IPTV جودة بث بدون تقطيع 
           <span className="text-slate-200 block mt-2 font-medium">
-            الإشتراك السنوي يضمن لك مشاهدة كأس العالم 2026 كامل بسعر اليوم!
+           اشترك الآن في اشتراك IPTV واستمتع بمشاهدة مباريات  والقنوات الرياضية العالمية والأفلام والمسلسلات بجودة عالية
           </span>
         </p>
       </div>
 
       {/* تحسين الـ Grid لتقليل جهد المتصفح في الحسابات Layout Reflow */}
-      <div className=" pb-5  flex flex-col  items-center  gap-6 w-full max-w-6xl px-4">
+      <div className=" pb-5  flex flex-wrap  items-center bg-amber-400 gap-4 w-full  px-4 ">
         <Price
           month="شهر واحد"
           eur="9"
