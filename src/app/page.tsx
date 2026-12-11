@@ -38,10 +38,10 @@ export default function Home() {
       {/**<My_List /> */}
       {/* --- القسم الأول: Menu_right --- */}
 
-      <Grid alt={sports.alt} src="/images/sanae.png" title={sports.title} paragraph={sports.paragraph} titlechannel={sports.titlechannel} channelsports={sports.channel} parachannel={sports.parachannel} />
-      <Grid alt={news.alt} src="/images/ghazza.webp" title={news.title} paragraph={news.paragraph} titlechannel={news.titlechannel} channelsports={news.channela} parachannel={sports.parachannel} />
-      <Grid alt={movies.alt} src="/images/ghazza.webp" title={movies.title} paragraph={movies.paragraph} titlechannel={movies.titlechannel} channelsports={movies.channel} parachannel={sports.parachannel} />
-      <Grid alt={kids.alt} src="/images/ghazza.webp" title={kids.title} paragraph={kids.paragraph} titlechannel={kids.titlechannel} channelsports={kids.channel} parachannel={kids.parachannel} />
+      <Grid alt={sports.alt} src="/images/sanae.png" title={sports.title} paragraph={sports.paragraph}  alt2="" src2="/images/beinsport-abonementiptv.webp" title2={sports.title2} paragraph2={sports.paragraph2} />
+      <Grid alt={news.alt} src="/images/ghazza.webp" title={news.title} paragraph={news.paragraph}  alt2={news.alt2} src2="/images/news-abonementiptv.webp" title2={news.title2} paragraph2={news.paragrah2} />
+      <Grid alt={movies.alt} src="/images/netflix.webp" title={movies.title} paragraph={movies.paragraph}  alt2={movies.alt2} src2="/images/netflix-abonementiptv.webp" title2={movies.title2} paragraph2={movies.paragraph2} />
+      <Grid alt={kids.alt} src="/images/kids.webp" title={kids.title} paragraph={kids.paragraph}  alt2={kids.alt2} src2="/images/kids-abonementiptv.webp" title2={kids.title2} paragraph2={kids.paragraph2}   />
 
 
 

@@ -1,3 +1,5 @@
+import { BiParagraph } from "react-icons/bi";
+
 export const homeContent = {
   Name: "IPTVFORJA",
   alternateName: [
@@ -34,99 +36,41 @@ export const homeContent = {
   sports: {
     alt: "واجهة تشغيل أفضل اشتراك IPTV في المغرب 2026 بجودة عالية وسيرفرات ثابتة",
     title: ["استمتع باقوى", "البث المباشر", "مباريات اليوم"],
-    paragraph:
-      "جميع القنوات الرياضيه العالميه بجوده عاليه وثبات قوي بدون تقطيع",
-    titlechannel: "قنوات رياضيه عالميه",
-    channel: [
-      { title: "beIN SPORTS" },
-      { title: "SSC Sports" },
-      { title: "Abu Dhabi Sports" },
-      { title: "Dubai Sports" },
-      { title: "Al Kass Sports" },
-      { title: "ON Time Sports" },
-      { title: "Arryadia" },
-      { title: "" },
-    ],
-    parachannel:
-      "يوجد المزيد من القنوات المتنوعة IPTVFORJA يوفر لك تجربة مجانية خذ تجربة الآن واكتشف محتوى ضخم وجودة بث عالية تلبي جميع اهتماماتك.",
+    paragraph:"جميع القنوات الرياضيه العالميه بجوده عاليه وثبات قوي بدون تقطيع",
+    alt2:"بث مباشر قنوات بي إن سبورت الرياضية بجودة 4K عبر اشتراك abonnement IPTV بدون تقطيع",
+    title2:"جميع قنوات beinSport",
+    paragraph2:"تابع جميع مباريات دوري أبطال أوروبا، الدوريات الخمس الكبرى، ومباريات المنتخب المغربي بتعليق عربي وجودة 4K بدون تقطيع"
+
+    
+    
   },
   /********************************************** */
   news: {
     alt: "تابع آخر الأخبار العالمية والمحلية لحظة بلحظة من أشهر القنوات الإخبارية.",
     title: ["تابع أهم", "الأخبار اليوم", "لحظة بلحظة"],
-    paragraph:
-      "تابع آخر الأخبار العالمية والمحلية لحظة بلحظة من أشهر القنوات الإخبارية.",
-    titlechannel: "قنوات إخبارية عالمية",
-    channela: [
-      // القنوات العربية
-      { title: "Al Jazeera" },
-      { title: "Al Arabiya" },
-      { title: "Sky News Arabia" },
-      { title: "Asharq News" },
-      { title: "Al Hadath" },
-      { title: "TRT عربي" },
-      { title: "France 24 Arabic" },
-      { title: "BBC News عربي" },
-      { title: "Russia Today Arabic" },
-      { title: "Al Mayadeen" },
-
-      { title: "" },
-    ],
+    paragraph:"تابع آخر الأخبار العالمية والمحلية لحظة بلحظة من أشهر القنوات الإخبارية.",
+    alt2:"بث مباشر أشهر القنوات الإخبارية العربية والفرنسية والعالمية بجودة 4K عبر اشتراك abonnement IPTV",
+    title2:"القنوات الإخبارية العالمية والعربية",
+    paragrah2:"تابع آخر الأخبار العاجلة والتغطيات الحصرية على مدار الساعة عبر أشهر القنوات العربية والفرنسية والعالمية (الجزيرة، العربية، France 24، BFM TV، BBC، CNN) بجودة عالية وثبات تام",
+    
   },
   movies: {
     alt: "مكتبة ضخمة من الأفلا المسلسلات الجديدة والكلاسيكية بجودة عالية وترجمة احترافية.",
     title: ["استمتع بأحدث", "أفلام ومسلسلات", "السينما بين يديك"],
+   paragraph:"مكتبة ضخمة من أفلام ومسلسلات الجديدة والكلاسيكية بجودة عالية وترجمة احترافية.",
+   alt2:"مشاهدة أحدث الأفلام والمسلسلات عبر باقات Netflix وشاهد VIP و OSN و HBO بجودة 4K مع اشتراك abonnement IPTV",
+   title2:"قنوات الأفلام والمسلسلات الحصرية",
+   paragraph2:"استمتع بمشاهدة أحدث الأفلام العالمية والمسلسلات الحصرية مترجمة للعربية عبر أشهر الباقات المدفوعة (Netflix، شاهد VIP، OSN+، HBO، Disney+) بجودة 4K وتحديث يومي مستمر"
 
-    paragraph:
-      "مكتبة ضخمة من أفلام ومسلسلات الجديدة والكلاسيكية بجودة عالية وترجمة احترافية.",
-    titlechannel: "أفلام ومسلسلات",
-    channel: [
-      { title: "Netflix" },
-      { title: "Shahid" },
-      { title: "TOD" },
-      { title: "OSN+" },
-      { title: "Disney+" },
-      { title: "Amazon Prime Video" },
-      { title: "StarzPlay" },
-      { title: "Apple TV+" },
-      { title: "Forja" },
-      { title: "" },
-    ],
-    parachannel:
-      "يوجد المزيد من أفلام ومسلسلات المتنوعة IPTVFORJA يوفر لك تجربة مجانية خذ تجربة الآن واكتشف محتوى ضخم وجودة بث عالية تلبي جميع اهتماماتك.",
+    
   },
 
   kids: {
     alt: "محتوى آمن وممتع للأطفال يشمل الكرتون والبرامج التعليمية بجودة ممتازة.",
     title: ["اكتشف", "عالم الأطفال", "الآمن وممتع"],
-
-    paragraph:
-      "محتوى آمن وممتع للأطفال يشمل الكرتون والبرامج التعليمية بجودة ممتازة.",
-    titlechannel: "محتوى آمن وممتع للأطفال",
-    channel: [
-      { title: "Cartoon Network" },
-      { title: "Cartoonito" },
-      { title: "Nickelodeon" },
-      { title: "Nick Jr." },
-      { title: "Disney Channel" },
-      { title: "Disney Junior" },
-      { title: "BabyTV" },
-      { title: "Boomerang" },
-      { title: "Spacetoon" },
-      { title: "MBC3" },
-      { title: "Baraem" },
-      { title: "Jeem TV" },
-      { title: "Toyor Al Janah" },
-      { title: "Nicktoons" },
-      { title: "TeenNick" },
-      { title: "Disney+" },
-      { title: "Netflix Kids" },
-      { title: "YouTube Kids" },
-      { title: "Noggin" },
-      { title: "Da Vinci Kids" },
-      { title: "" },
-    ],
-    parachannel:
-      "يوجد المزيد من محتوى آمن وممتع للأطفال IPTVFORJA يوفر لك تجربة مجانية خذ تجربة الآن واكتشف محتوى ضخم وجودة بث عالية تلبي جميع اهتماماتك",
+    paragraph:"محتوى آمن وممتع للأطفال يشمل الكرتون والبرامج التعليمية بجودة ممتازة.",
+   alt2:"بث مباشر أشهر قنوات الأطفال والرسوم المتحركة المدفوعة Disney و Nickelodeon و Canal+ Kids بجودة 4K عبر اشتراك abonnement IPTV",
+   title2:"قنوات الأطفال والرسوم المتحركة",
+   paragraph2:"محتوى آمن وممتع لأطفالك يجمع أشهر باقات وقنوات الكرتون المدفوعة (Disney+، Nickelodeon، Canal+ Kids، OSN Kids، جيم، براعم) مدبلجة ومترجمة بجودة عالية بدون إعلانات مزعجة."
   },
 };

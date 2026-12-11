@@ -12,13 +12,16 @@ interface Props {
   alt: string;
   src: string;
   title: string[];
-  titlechannel: string;
+  
   paragraph: string;
-  parachannel: string;
-  channelsports: MarqueeItem[];
+  src2:string;
+  alt2:string;
+  title2:string;
+  paragraph2:string;
+ 
 }
 
-export default function Grid({ src, alt, title, paragraph }: Props) {
+export default function Grid({ src, alt, title, paragraph, src2, alt2,title2,paragraph2, }: Props) {
   return (
     <section className=" grid md:grid-cols-2 md:gap-1 w-full min-h-[80vh] md:h-[50vh]  pt-5">
       <div className="relative h-[50vh] md:min-h-[60vh] flex ">
@@ -68,10 +71,10 @@ export default function Grid({ src, alt, title, paragraph }: Props) {
       </div>
       <section className="flex items-center justify-center w-full  ">
         <div className=" w-[90%] shadow-lg shadow-red-600 overflow-hidden    rounded-xl text-white">
-          <div className=" relative w-full h-40 md:h-1/2 bg-zinc-800 rounded-lg mb-4">
+          <div className=" relative w-full h-48 md:h-1/2 bg-zinc-800 rounded-lg mb-4">
             <Image
-              src="/images/beinsport.jpg"
-              alt="بث مباشر قنوات بي إن سبورت beIN Sports جودة 4K بدون تقطيع"
+              src={src2}
+              alt={alt2}
               fill
               sizes="(max-width: 640px) 100vw, 50vw"
               quality={80}
@@ -79,17 +82,20 @@ export default function Grid({ src, alt, title, paragraph }: Props) {
             />
           </div>
 
-         <div className=" p-2 rounded-2xl ">
-           <h3 className="text-xl font-bold mb-2">قنوات beINSport </h3>
-          <p className="text-sm text-slate-400 mb-4">
-            تابع جميع مباريات دوري أبطال أوروبا، الدوريات الخمس الكبرى، ومباريات
-            المنتخب المغربي بتعليق عربي وجودة 4K بدون تقطيع.
-          </p>
+          <div className=" p-2 rounded-2xl ">
+            <h3 className="text-xl font-bold mb-2">{title2} </h3>
+            <p className="text-sm text-slate-200 mb-4">
+             {paragraph2}
+            </p>
 
-          <button className="w-full py-2 bg-red-600 rounded-lg font-bold">
-            زر تجريبي
-          </button>
-         </div>
+            <Link
+            href="/abonnement-iptv"
+            className="bg-red-600 py-1.5 w-full mt-1 rounded-md border-2 border-red-600 flex justify-center gap-2"
+          >
+            <Crown />
+            اشترك الان
+          </Link>
+          </div>
         </div>
       </section>
     </section>
