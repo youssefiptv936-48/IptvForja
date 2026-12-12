@@ -72,7 +72,7 @@ export default function RootLayout({
 
         <Navbar />
 
-        <main className="h-auto" >{children}</main>
+        <main className="h-auto">{children}</main>
 
         <Footer />
 
@@ -80,12 +80,12 @@ export default function RootLayout({
 
         <Script id="microsoft-clarity" strategy="afterInteractive">
           {`
-            (function(c,l,a,r,i,t,y){
-                c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-                t=l.createElement(r);t.async=1;t.src="https://clarity.ms"+i;
-                y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-            })(window, document, "clarity", "script", "zqkp1tm7rs");
-          `}
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zqkp1tm7rs");
+  `}
         </Script>
       </body>
     </html>
