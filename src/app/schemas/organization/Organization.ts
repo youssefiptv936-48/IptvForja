@@ -13,7 +13,9 @@ export const Organization = {
         "@type": "ImageObject",
         "@id": "https://iptvforja.com/#logo",
         "url": "https://iptvforja.com/IptvForja.svg",
-        "contentUrl": "https://iptvforja.com/IptvForja.svg",
+        "contentUrl": "https://iptvforja.com/iptvforja.png",
+        "width": 512,
+        "height": 512,
         "caption": homeContent.Name
       },
       "image": {

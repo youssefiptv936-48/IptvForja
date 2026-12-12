@@ -6,6 +6,7 @@ import P from "./components/HtmlTools/P";
 import DivScreen from "./components/HtmlTools/DivScreen";
 import My_List from "./components/ChannelList/My_List";
 import { homeContent } from "./Data_Home/HomeContent";
+import Subsciab from "./components/Subsciab";
 
 
  
@@ -16,6 +17,13 @@ export default function Home() {
   const { news } = homeContent;
   const { movies } = homeContent;
   const { kids } = homeContent;
+  const list = [
+    { src: '/images/abonement-iptv-beinsport.webp', alt: 'Abonnement IPTV',  href: '/1', title: 'Abonnement IPTV', },
+    { src: '/images/abonement-iptv-skysport.webp', alt: 'Abonnement IPTV',  href: '/2', title: 'Abonnement IPTV' },
+    { src: '/images/abonement-iptv-tod.webp', alt: 'Abonnement IPTV',  href: '/3', title: 'Abonnement IPTV' },
+    { src: '/images/abonement-iptv', alt: 'Abonnement IPTV',  href: '/4', title: 'Abonnement IPTV' },
+  
+  ]
  
   return (
     <main className="  relative overflow-x-auto">
@@ -28,6 +36,7 @@ export default function Home() {
       
 
       <Grid alt={sports.alt} src="/images/sanae.png" title={sports.title} paragraph={sports.paragraph}  alt2="" src2="/images/beinsport-abonementiptv.webp" title2={sports.title2} paragraph2={sports.paragraph2} />
+      <Subsciab items={list}/>
       <Grid alt={news.alt} src="/images/ghazza.webp" title={news.title} paragraph={news.paragraph}  alt2={news.alt2} src2="/images/news-abonementiptv.webp" title2={news.title2} paragraph2={news.paragrah2} />
       <Grid alt={movies.alt} src="/images/netflix.webp" title={movies.title} paragraph={movies.paragraph}  alt2={movies.alt2} src2="/images/netflix-abonementiptv.webp" title2={movies.title2} paragraph2={movies.paragraph2} />
       <Grid alt={kids.alt} src="/images/kids.webp" title={kids.title} paragraph={kids.paragraph}  alt2={kids.alt2} src2="/images/kids-abonementiptv.webp" title2={kids.title2} paragraph2={kids.paragraph2}   />
