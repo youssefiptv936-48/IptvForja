@@ -1,12 +1,5 @@
 
-
-
-// ضروري لاستخدام useAccordion
-// Stop-Process -Id (Get-NetTCPConnection -LocalPort 3000).OwningProcess -Force
 import Grid from "./components/HtmlTools/Grid";
-// حل مشكلة المسار: تأكد أن الملف موجود في مجلد app باسم globals.css أو قم بتسميته Style.css في نفس المجلد
-
-
 import Accordion from "./components/Accordion";
 import H2 from "./components/HtmlTools/H2";
 import P from "./components/HtmlTools/P";
@@ -18,9 +11,6 @@ import { homeContent } from "./Data_Home/HomeContent";
  
 
 
-
-
-
 export default function Home() {
   const { sports } = homeContent;
   const { news } = homeContent;
@@ -29,14 +19,13 @@ export default function Home() {
  
   return (
     <main className="  relative overflow-x-auto">
-      
+       
    
   
       <DivScreen></DivScreen>
 
       <My_List />
-      {/**<My_List /> */}
-      {/* --- القسم الأول: Menu_right --- */}
+      
 
       <Grid alt={sports.alt} src="/images/sanae.png" title={sports.title} paragraph={sports.paragraph}  alt2="" src2="/images/beinsport-abonementiptv.webp" title2={sports.title2} paragraph2={sports.paragraph2} />
       <Grid alt={news.alt} src="/images/ghazza.webp" title={news.title} paragraph={news.paragraph}  alt2={news.alt2} src2="/images/news-abonementiptv.webp" title2={news.title2} paragraph2={news.paragrah2} />

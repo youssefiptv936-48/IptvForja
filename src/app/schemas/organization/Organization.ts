@@ -51,7 +51,7 @@ export const Organization = {
           "areaServed": "MA",
         }
       ],
-      "sameAs":homeContent.SocialMedia
+      "sameAs": Object.values(homeContent.SocialMedia)
     },
     {
       "@type": "WebSite",

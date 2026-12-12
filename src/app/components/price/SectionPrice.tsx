@@ -4,7 +4,7 @@ import H1 from '../HtmlTools/H1'
 
 export default function SectionPrice() {
   return (
-    <section className="  flex flex-col mt-20 items-center  " aria-labelledby="pricing-title">
+    <section className="  flex flex-col mt-20 items-center justify-center " aria-labelledby="pricing-title">
       <div className="w-[90%]  ">
         <H1>
           افضل اشتراك iptv 
@@ -23,7 +23,7 @@ export default function SectionPrice() {
       </div>
 
       {/* تحسين الـ Grid لتقليل جهد المتصفح في الحسابات Layout Reflow */}
-      <div className=" pb-5  flex flex-wrap  items-center bg-amber-400 gap-4 w-full  px-4 ">
+      <div className=" pb-5  flex flex-wrap  items-center justify-center  gap-4 w-full  px-4 ">
         <Price
           month="شهر واحد"
           eur="9"

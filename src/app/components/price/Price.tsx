@@ -22,7 +22,7 @@ export default function Price({ month, link, eur, featured, planId }: PriceProps
       }`}
     >
       {featured && (
-        <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-yellow-500 text-black text-xl font-black px-4 py-1 rounded-full uppercase">
+        <span className="absolute -top-4 left-1/2 -translate-x-1/2 bg-yellow-500 text-black text-xl font-black px-4 py-1 rounded-full uppercase">
           الأكثر توفيراً
         </span>
       )}
