@@ -23,8 +23,8 @@ interface Props {
 
 export default function Grid({ src, alt, title, paragraph, src2, alt2,title2,paragraph2, }: Props) {
   return (
-    <section className=" grid md:grid-cols-2 md:gap-1 w-full min-h-[80vh] md:h-[50vh]  pt-5">
-      <div className="relative h-[50vh] md:min-h-[60vh] flex ">
+    <section className=" grid md:grid-cols-2 md:gap-1  w-full min-h-[80vh] md:h-[50vh]  pt-5">
+      <div className="relative h-[50vh] md:h-full flex ">
         <div className="relative h-full w-full ">
           <Image
             src={src}
@@ -70,15 +70,15 @@ export default function Grid({ src, alt, title, paragraph, src2, alt2,title2,par
         </div>
       </div>
       <section className="flex items-center justify-center w-full  ">
-        <div className=" w-[90%] shadow-lg shadow-red-600 overflow-hidden    rounded-xl text-white">
-          <div className=" relative w-full h-48 md:h-1/2 bg-zinc-800 rounded-lg mb-4">
+        <div className="  min-h-90 w-[90%] md:w-[76%] shadow-lg shadow-red-600 overflow-hidden    rounded-xl text-white">
+          <div className=" relative w-full min-h-48 lg:h-90 md:h-1/2  rounded-lg mb-4">
             <Image
               src={src2}
               alt={alt2}
               fill
               sizes="(max-width: 640px) 100vw, 50vw"
               quality={80}
-              className="object-cover"
+              className="object-contain"
             />
           </div>
 

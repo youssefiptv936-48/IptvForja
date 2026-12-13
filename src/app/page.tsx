@@ -18,10 +18,10 @@ export default function Home() {
   const { movies } = homeContent;
   const { kids } = homeContent;
   const list = [
-    { src: '/images/abonement-iptv-1mois.webp', alt: 'Abonnement IPTV',  href: '/1', title: 'Abonnement IPTV', },
-    { src: '/images/abonement-iptv-3mois.webp', alt: 'Abonnement IPTV',  href: '/2', title: 'Abonnement IPTV' },
-    { src: '/images/abonement-iptv-6mois.webp', alt: 'Abonnement IPTV',  href: '/3', title: 'Abonnement IPTV' },
-    { src: '/images/abonement-iptv-12mois.webp', alt: 'Abonnement IPTV',  href: '/4', title: 'Abonnement IPTV' },
+    { src: '/images/abonement-iptv-1mois.webp', alt: 'abonement-iptv-1mois',  href: 'https://wa.me/212609851199?text=اريد+اشتراك+شهر+واحد', title: 'Abonnement IPTV', },
+    { src: '/images/abonement-iptv-3mois.webp', alt: 'abonement-iptv-3mois',  href: 'https://wa.me/212609851199?text=اريد+اشتراك+3+أشهر', title: 'Abonnement IPTV' },
+    { src: '/images/abonement-iptv-6mois.webp', alt: 'abonement-iptv-6mois',  href: 'https://wa.me/212609851199?text=اريد+اشتراك+6+أشهر', title: 'Abonnement IPTV' },
+    { src: '/images/abonement-iptv-12mois.webp', alt: 'abonement-iptv-12mois',  href: 'https://wa.me/212609851199?text=اريد+اشتراك+12+شهر', title: 'Abonnement IPTV' },
   
   ]
  
