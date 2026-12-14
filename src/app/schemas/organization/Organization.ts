@@ -6,65 +6,69 @@ export const Organization = {
     {
       "@type": ["Organization", "OnlineBusiness"],
       "@id": "https://iptvforja.com/#organization",
-      "name": homeContent.Name,
-      "alternateName": homeContent.alternateName,
-      "url": "https://iptvforja.com/",
-      "logo": {
+      name: homeContent.Name,
+      alternateName: homeContent.alternateName,
+      url: "https://iptvforja.com/",
+      logo: {
         "@type": "ImageObject",
         "@id": "https://iptvforja.com/#logo",
-        "url": "https://iptvforja.com/IptvForja.svg",
-        "contentUrl": "https://iptvforja.com/iptvforja.png",
-        "width": 512,
-        "height": 512,
-        "caption": homeContent.Name
+        url: "https://iptvforja.com/iptvForja.png",
+        contentUrl: "https://iptvforja.com/iptvforja.png",
+        width: 512,
+        height: 512,
+        caption: homeContent.Name,
       },
-      "image": {
+      image: {
         "@type": "ImageObject",
         "@id": "https://iptvforja.com/#primaryimage",
-        "url": "https://iptvforja.com/abonnement-iptv.webp"
+        url: "https://iptvforja.com/abonnement-iptv.webp",
       },
-      "slogan": homeContent.contentSpecial.slogan,
-      "description": homeContent.contentSpecial.description,
-      "email": homeContent.email,
-      "telephone": homeContent.telephone,
-      "foundingDate": "2020",
-      "areaServed": [
-        
+      slogan: homeContent.contentSpecial.slogan,
+      description: homeContent.contentSpecial.description,
+      email: homeContent.email,
+      telephone: homeContent.telephone,
+      foundingDate: "2020",
+      areaServed: [
+        {
+          "@type": "Country",
+          name: "Morocco",
+        },
+
         {
           "@type": "Place",
-          "name": "Worldwide"
-        }
+          name: "Worldwide",
+        },
       ],
-    
-      "contactPoint": [
+
+      contactPoint: [
         {
           "@type": "ContactPoint",
-          "telephone": homeContent.telephone,
-          "email": homeContent.email,
-          "contactType": "customer support",
-          "areaServed": "MA",
-          "availableLanguage": ["ar", "fr"]
+          telephone: homeContent.telephone,
+          email: homeContent.email,
+          contactType: "customer support",
+          areaServed: "MA",
+          availableLanguage: ["ar", "fr"],
         },
         {
           "@type": "ContactPoint",
-          "telephone": homeContent.telephone,
-          "email": homeContent.email,
-          "contactType": "sales",
-          "areaServed": "MA",
-        }
+          telephone: homeContent.telephone,
+          email: homeContent.email,
+          contactType: "sales",
+          areaServed: "MA",
+        },
       ],
-      "sameAs": Object.values(homeContent.SocialMedia)
+      sameAs: Object.values(homeContent.SocialMedia),
     },
     {
       "@type": "WebSite",
       "@id": "https://iptvforja.com/#website",
-      "url": "https://iptvforja.com/",
-      "name": homeContent.Name,
-      "description": homeContent.contentSpecial.description,
-      "inLanguage": "ar",
-      "publisher": {
-        "@id": "https://iptvforja.com/#organization"
-      }
-    }
-  ]
+      url: "https://iptvforja.com/",
+      name: homeContent.Name,
+      description: homeContent.contentSpecial.description,
+      inLanguage: "ar-MA",
+      publisher: {
+        "@id": "https://iptvforja.com/#organization",
+      },
+    },
+  ],
 };

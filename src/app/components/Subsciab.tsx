@@ -14,7 +14,7 @@ interface Props {
 
 export default function Subsciab({ items }: Props) {
   return (
-    <section className=" grid grid-cols-2 gap-4  p-4 md:px-10 md:gap-6">
+    <section className=" grid grid-cols-2 gap-4  p-4 md:px-10 md:gap-6 md:grid-cols-4">
       {items.map((item, index) => (
         <div
           key={index}

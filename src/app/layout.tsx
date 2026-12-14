@@ -7,17 +7,38 @@ import { Organization } from "./schemas/organization/Organization";
 import { GoogleAnalytics } from "@next/third-parties/google";
 
 export const metadata: Metadata = {
+  // 1. الرابط الأساسي للموقع (ممتاز كما هو، لا تغيره)
   metadataBase: new URL("https://iptvforja.com"),
 
-  title: "أفضل اشتراك IPTV في المغرب 2026 – سيرفرات بدون تقطيع ودعم فني",
+  // 2. تعديل العنوان ليدعم الصفحات الفرعية تلقائياً ويمنع التكرار
+  title: {
+    // يظهر هذا العنوان في الصفحة الرئيسية أو أي صفحة لم تحدد لها عنواناً
+    default: "أفضل اشتراك IPTV في المغرب 2026 – سيرفرات بدون تقطيع ودعم فني",
+    // يضيف اسم موقعك تلقائياً بجانب عنوان أي صفحة فرعية (مثلاً: باقات الأسعار | IPTV Forja)
+    template: "%s | IPTVForja",
+  },
 
+  // 3. الوصف الافتراضي العام (ممتاز، وسيتم استبداله تلقائياً عندما تكتب وصفاً في أي صفحة فرعية)
   description:
     "استمتع بأقوى سيرفرات IPTV في المغرب مع دعم فني مستمر وجودة 4K فائقة السرعة.",
 
-  alternates: {
-    canonical: "/",
+  // ⚠️ تنبيه: تم حذف alternates: { canonical: "/" } من هنا!
+  // السبب: وجودها في layout يجعل جوجل يعتبر كل صفحات موقعك الفرعية مجرد نسخة مكررة من الرئيسية.
+  // الحل: انقل سطر canonical: "/" إلى ملف الصفحة الرئيسية (app/page.tsx) فقط.
+
+  // 4. إضافة إعدادات Open Graph (مهمة جداً عند مشاركة رابط موقعك في واتساب وتيليجرام وفيسبوك)
+  openGraph: {
+    type: "website",
+    locale: "ar_MA",
+    siteName: "IPTV Forja",
+    title: "أفضل اشتراك IPTV في المغرب 2026 – سيرفرات بدون تقطيع",
+    description:
+      "استمتع بأقوى سيرفرات IPTV في المغرب مع دعم فني مستمر وجودة 4K فائقة السرعة.",
+    // أضف رابط صورة بانر احترافية لموقعك (يفضل بمقاس 1200x630) لتظهر في واتساب
+    images: ["/images/iptv.png"], 
   },
 
+  // 5. أيقونات الموقع (ممتازة ومكتملة كما كتبتها تماماً)
   icons: {
     icon: [
       { url: "/iptvforja.png", sizes: "any" },
@@ -42,7 +63,6 @@ export const metadata: Metadata = {
         type: "image/png",
       },
     ],
-
     apple: [
       {
         url: "/iptvforja-180x180.png",

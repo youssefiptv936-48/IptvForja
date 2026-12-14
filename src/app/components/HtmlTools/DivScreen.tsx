@@ -13,7 +13,7 @@ export default function FullScreenSlider() {
   const slides = [
     {
       alt: sports.alt,
-      src: "/images/sanae.png",
+      src: "/images/iptv.png",
       title: sports.title,
       paragraph: sports.paragraph,
     },

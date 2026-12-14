@@ -78,7 +78,7 @@ export default function Grid({ src, alt, title, paragraph, src2, alt2,title2,par
               fill
               sizes="(max-width: 640px) 100vw, 50vw"
               quality={80}
-              className="object-contain"
+              className=" object-cover  md:object-contain"
             />
           </div>
 
