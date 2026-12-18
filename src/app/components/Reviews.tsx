@@ -45,7 +45,7 @@ export default function Reviews({ items }: Props) {
             </div>
 
             <div className="flex items-center gap-2">
-              <div className="w-10 h-10 rounded-full bg-red-600/15 border border-red-600/30 flex items-center justify-center font-bold text-red-500">
+              <div className="w-10 h-10 rounded-full  border border-red-600/30 flex items-center justify-center font-bold text-red-500">
                 {item.fullName.charAt(0)}
               </div>
 
