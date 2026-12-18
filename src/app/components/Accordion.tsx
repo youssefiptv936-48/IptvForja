@@ -23,12 +23,12 @@ export default function Accordion({
     <div
       itemScope
     
-      className={`mx-5 mt-1 rounded-xl overflow-hidden transition-all duration-300 ${
+      className={` mt-1 rounded-xl overflow-hidden transition-all duration-300 ${
         isOpen ? "bg-[#1F2022]" : ""
       }`}
     >
       <div
-        className="bg-linear-to-l from-[#ed0e0e] to-[#a30525] flex items-center justify-between p-3 cursor-pointer font-bold text-amber-50"
+        className="bg-red-600/60 flex items-center justify-between p-3 cursor-pointer font-bold text-amber-50"
         onClick={() => setIsOpen(!isOpen)} // التغيير هنا مباشرة
         role="button"
         aria-expanded={isOpen}

@@ -1,4 +1,4 @@
-import { BiParagraph } from "react-icons/bi";
+;
 
 export const homeContent = {
   Name: "IPTVFORJA",

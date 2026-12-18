@@ -8,6 +8,7 @@ import My_List from "./components/ChannelList/My_List";
 import { homeContent } from "./Data_Home/HomeContent";
 import { HomeSchema } from "./schemas/HomeSchema";
 import Subsciab from "./components/Subsciab";
+import Reviews from "./components/Reviews";
 
 export const metadata: Metadata = {
   title: {
@@ -32,32 +33,22 @@ export default function Home() {
   // ✅ 1. تصحيح: استخراج faqs مع باقي البيانات من homeContent
   const { sports, news, movies, kids, faqs } = homeContent;
 
-  const list = [
-    {
-      src: "/images/abonement-iptv-1mois.webp",
-      alt: "اشتراك IPTV شهر واحد",
-      href: "https://wa.me/212609851199?text=اريد+اشتراك+شهر+واحد",
-      title: "اشتراك IPTV شهر واحد - $9.99",
-    },
-    {
-      src: "/images/abonement-iptv-3mois.webp",
-      alt: "اشتراك IPTV 3 أشهر",
-      href: "https://wa.me/212609851199?text=اريد+اشتراك+3+أشهر",
-      title: "اشتراك IPTV 3 أشهر - $14.99",
-    },
-    {
-      src: "/images/abonement-iptv-6mois.webp",
-      alt: "اشتراك IPTV 6 أشهر",
-      href: "https://wa.me/212609851199?text=اريد+اشتراك+6+أشهر",
-      title: "اشتراك IPTV 6 أشهر - $20.99",
-    },
-    {
-      src: "/images/abonement-iptv-12mois.webp",
-      alt: "اشتراك IPTV 12 شهر",
-      href: "https://wa.me/212609851199?text=اريد+اشتراك+12+شهر",
-      title: "اشتراك IPTV 12 شهر - $34.99",
-    },
-  ];
+  const pricingList = [
+  { month: "شهر واحد", link: "https://wa.me/212609851199?text=أريد+اشتراك+شهر+واحد", mad: "99" },
+  { month: "3 أشهر", link: "https://wa.me/212609851199?text=أريد+اشتراك+3+أشهر", mad: "149" },
+  { month: "6 أشهر", link: "https://wa.me/212609851199?text=أريد+اشتراك+6+أشهر", mad: "199" },
+  { month: "12 شهر", link: "https://wa.me/212609851199?text=أريد+اشتراك+12+شه", mad: "349" },
+];
+const reviewList = [
+  { fullName: "يوسف المنصوري", descUser: "صراحة أفضل اشتراك جربته حتى الآن، البث ثابت جداً أثناء المباريات الكبرى وجودة عالية بدون أي تقطيع.", subsciabDate: "قبل 3 أيام • اشتراك 12 شهر" },
+  { fullName: "سفيان البقالي", descUser: "تعامل احترافي وسريع، تم تفعيل الاشتراك في أقل من 5 دقائق مع شرح واضح لطريقة التشغيل على الشاشة الذكية.", subsciabDate: "قبل أسبوع • اشتراك 6 أشهر" },
+  { fullName: "مريم العلمي", descUser: "مكتبة الأفلام والمسلسلات ضخمة ومحدثة باستمرار، والقنوات الترفيهية والرياضية تعمل بسلاسة تامة. أنصح به بشدة.", subsciabDate: "قبل أسبوعين • اشتراك 12 شهر" },
+  { fullName: "حمزة التازي", descUser: "دعم فني متجاوب في أي وقت، والسيرفر مستقر جداً حتى في أوقات الذروة. خدمة تستحق الثقة فعلاً.", subsciabDate: "قبل شهر • اشتراك 3 أشهر" },
+    { fullName: "عبد الرحيم الإدريسي", descUser: "أعجبني سهولة التشغيل على جهاز Android TV وتطبيق HotPlayer، القنوات تفتح بسرعة فائقة وبدون أي تأخير.", subsciabDate: "قبل 4 أيام • اشتراك 12 شهر" },
+  { fullName: "سلمى بنجلون", descUser: "اشتراك عائلي رائع، قنوات الأطفال والأفلام المترجمة تعمل بجودة عالية جداً، والسعر مناسب مقارنة بالخدمات الأخرى.", subsciabDate: "قبل 10 أيام • اشتراك 6 أشهر" },
+
+];
+
 
   return (
     <section className="relative overflow-x-auto">
@@ -117,7 +108,8 @@ export default function Home() {
         paragraph2={kids.paragraph2}
       />
 
-      <Subsciab items={list} />
+     <Subsciab items={pricingList} />
+     <Reviews items={reviewList}/>
 
       {/* --- الأسئلة الشائعة --- */}
       <div className="py-10 text-center px-4">

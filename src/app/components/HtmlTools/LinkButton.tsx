@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { FaArrowLeftLong } from "react-icons/fa6";
+import { ArrowLeft } from "lucide-react";
 
 
 
@@ -18,7 +18,7 @@ export default function LinkButton({ children, href }: Props) {
     
 
      {children}
-     <FaArrowLeftLong />
+     <ArrowLeft />
     </Link>
   );
 }

@@ -1,3 +1,4 @@
+
 import { ReactNode } from "react";
 
 interface FeatureCardProps {
@@ -13,48 +14,72 @@ export default function FeatureCard({
 }: FeatureCardProps) {
   return (
     <div
-      
       className="
-        w-full
-        rounded-xl
-        border border-red-600/50
-        bg-black
-        p-5
+        group
+        relative
         flex
+        min-h-24
+        w-full
         items-center
         gap-4
-        shadow-[inset_0_0_35px_#ff000020]
-        min-h-24
+        overflow-hidden
+        rounded-xl
+        border
+        border-white/10
+        bg-gradient-to-l
+        from-[#171717]
+        to-black
+        p-5
+        shadow-[inset_0_0_25px_rgba(220,38,38,0.06)]
+        transition-all
+        duration-300
+        hover:-translate-y-1
+        hover:border-red-600/60
+        hover:shadow-[0_8px_30px_rgba(220,38,38,0.12)]
       "
     >
-      {/* Icon */}
-     
-
       {/* Text */}
-      <div className="flex flex-col text-right w-[80%]">
-        <h3 className="text-white text-lg font-bold ">
+      <div className="flex w-[80%] flex-col text-right">
+        <h3
+          className="
+            text-lg
+            font-bold
+            text-white
+            transition-colors
+            duration-300
+            group-hover:text-red-500
+          "
+        >
           {title}
         </h3>
 
-        <p className="text-slate-300 text-sm leading-7">
+        <p className="text-sm leading-7 text-slate-400 transition-colors duration-300 group-hover:text-slate-300">
           {description}
         </p>
       </div>
-       <div
+
+      {/* Icon */}
+      <div
         className="
-          w-16
-          h-16
-          rounded-full
           flex
+          h-14
+          w-14
+          shrink-0
           items-center
           justify-center
-          border border-red-600/40
+          rounded-xl
+          border
+          border-red-600/30
+          bg-red-600/10
+          text-3xl
           text-red-500
-          shadow-[0_0_25px_#ff000080,inset_0_0_20px_#ff000040]
-          shrink-0
-          text-4xl 
-        
-          
+          transition-all
+          duration-300
+          group-hover:scale-110
+          group-hover:border-red-600/70
+          group-hover:bg-red-600
+          group-hover:text-white
+          group-hover:shadow-[0_0_20px_rgba(220,38,38,0.35)]
         "
       >
         {icon}

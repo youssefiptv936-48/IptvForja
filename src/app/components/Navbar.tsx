@@ -27,7 +27,7 @@ export default function Navbar() {
   };
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 bg-black">      {/***** قسم الهاتف (Responsive) Start *****/}
+    <header className="fixed inset-x-0 top-0 z-50 bg-black  ">      {/***** قسم الهاتف (Responsive) Start *****/}
       <nav
         className={`h-20 pr-10 pl-10 flex items-center justify-between px-2 text-slate-200  lg:hidden ${open ? "bg-black" : ""
           }`}
