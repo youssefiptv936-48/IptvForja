@@ -27,7 +27,7 @@ export default function Reviews({ items }: Props) {
         {items.map((item, index) => (
           <div
             key={index}
-            className="relative flex flex-col rounded-2xl border border-red-600/30 bg-[#111214] p-5 gap-4 text-slate-100 transition-all duration-300 hover:-translate-y-2 hover:border-red-600 hover:shadow-lg hover:shadow-red-600/15"
+            className="relative flex flex-col rounded-2xl border border-red-600/30 bg-red-950/20 p-5 gap-4 text-slate-100 transition-all duration-300 hover:-translate-y-2 hover:border-red-600 hover:shadow-lg hover:shadow-red-600/15"
           >
             <div className="flex items-center justify-between">
               <Quote className="w-8 h-8 text-red-600/60" />
